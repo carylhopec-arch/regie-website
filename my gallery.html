@@ -1,0 +1,206 @@
+<!-- ===== mygallery.html ===== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Gallery</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f3e8ff, #e9d5ff, #ddd6fe);
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background: linear-gradient(90deg, #8b5cf6, #a78bfa);
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(139,92,246,0.4);
+}
+
+nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #fce7ff;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(139,92,246,0.25);
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    color: #6d28d9;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 30%;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(139,92,246,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(139,92,246,0.4);
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<div class="container">
+    <h1>My Gallery</h1>
+    <div class="gallery">
+        <img src="Image1.jpg" alt="Photo 1">
+        <img src="Image2.jpg" alt="Photo 2">
+        <img src="Image3.JPG" alt="Photo 3">
+        <img src="Image4.jpg" alt="Photo 4">
+        <img src="Image5.jpg" alt="Photo 5">
+        <img src="Image6.jpg" alt="Photo 6">
+    </div>
+</div>
+
+</body>
+</html>
+
+
+<!-- ===== index.html ===== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f3e8ff, #e9d5ff, #ddd6fe);
+}
+
+nav {
+    background: linear-gradient(90deg, #8b5cf6, #a78bfa);
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(139,92,246,0.4);
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #fce7ff;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(139,92,246,0.25);
+    text-align: center;
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    color: #6d28d9;
+    margin-bottom: 10px;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e9d5ff;
+    box-shadow: 0 6px 15px rgba(167,139,250,0.35);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+.info p {
+    font-size: 18px;
+    margin: 6px 0;
+    color: #4c1d95;
+}
+
+.quote {
+    margin-top: 25px;
+    font-style: italic;
+    color: #7c3aed;
+    font-size: 17px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="my gallery.html">Home</a>
+    <a href="My autobiography.html">Autobiography</a>
+    <a href="my gallery.html">Gallery</a>
+    <a href="video1.mp4">Videos</a>
+    <a href="My autobiography.html">Songs</a>
+</nav>
+
+<div class="container">
+    <img src="profilepic.jpg" alt="Profile Picture" class="profile-img">
+    <h1>Regie Villamor Magnifico</h1>
+    <div class="info">
+        <p><strong>Year:</strong> 4th Year</p>
+        <p><strong>Section:</strong> BIT major in CT Section T</p>
+    </div>
+    <p class="quote">“Growth begins the moment you choose to believe in the person you are becoming.”</p>
+</div>
+
+</body>
+</html>
